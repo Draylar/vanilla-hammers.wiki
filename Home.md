@@ -1,4 +1,4 @@
 Welcome to the Vanilla Hammers wiki!
 
-Item Tiers
+* [Item Stats](https://github.com/Draylar/vanilla-hammers/wiki/Stats)
 Item Recipes
