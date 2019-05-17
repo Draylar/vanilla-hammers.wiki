@@ -2,10 +2,10 @@ By default, the durability modifier is 5. To get the final durability of an item
 
 The final speed of an item can be found by dividing the speed stat of the material by 3.5.
 
-`Wood:`
- `Speed: 2`
- `Durability: 59`
- `Enchantability: 15`
+Wood:
+ * Speed: 2
+ * Durability: 59
+ * Enchantability: 15
 
 Stone:
  Speed: 4
