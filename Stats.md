@@ -85,3 +85,21 @@ Potato:
  * Durability: 500
  * Enchantability: 100
  * Mining Level: 1
+
+Glowstone:
+ * Speed: 5
+ * Durability: 442
+ * Enchantability: 15
+ * Mining Level: 2
+
+Nether:
+ * Speed: 5
+ * Durability: 280
+ * Enchantability: 77
+ * Mining Level: 1
+
+Vibranium:
+ * Speed: 22
+ * Durability: 21850
+ * Enchantability: 7
+ * Mining Level: 3
