@@ -1,85 +1,21 @@
 By default, the durability modifier is 5. To get the final durability of an item, multiply the durability stat by the modifier.
 
-Wood:
- * Speed: .57
- * Durability: 59
- * Enchantability: 15
- * Mining Level: 0
+### Hammers 
+Name | Speed | Durability | Enchantability | Mining Level
+:---:|:---:|:---:|:---:|:---:|
+Wood Hammer | 0.57 | 59 | 15 | 0
+Stone Hammer | 1.15 | 131 | 5 | 1
+Iron Hammer | 1.7 | 250 | 14 | 2
+Gold Hammer | 3.5 | 32 | 22 | 0
+Diamond Hammer | 2.3 | 1561 | 10 | 3
+Netherite Hammer | 2.6 | 2031 | 15 | 4
+Emerald Hammer | 3.4 | 1028 | 25 | 3
+Obsidian Hammer | 1.4 | 2048 | 5 | 2
+Lapis Hammer | 1.7 | 220 | 30 | 1
+Quartz Hammer | 2.3 | 1028 | 10 | 2
+Fiery Hammer | 2 | 750 | 15 | 3
+Prismarine Hammer | 3.4 | 750 | 20 | 3
+Ender Hammer | 2.85 | 1561 | 10 | 3
+Slime Hammer | 1.7 | 1500 | 20 | 2
 
-Stone:
- * Speed: 1.15
- * Durability: 131
- * Enchantability: 5
- * Mining Level: 1
-
-Iron:
- * Speed: 1.7
- * Durability: 250
- * Enchantability: 14
- * Mining Level: 2
-
-Gold:
- * Speed: 3.5
- * Durability: 32
- * Enchantability: 22
- * Mining Level: 0
-
-Diamond:
- * Speed: 2.3
- * Durability: 1561
- * Enchantability: 10
- * Mining Level: 3
-
-Netherite:
- * Speed: 2.6
- * Durability: 2031
- * Enchantability: 15
- * Mining Level: 4
-
-Emerald:
- * Speed: 3.4
- * Durability: 1028
- * Enchantability: 25
- * Mining Level: 3
-
-Obsidian:
- * Speed: 1.4
- * Durability: 2048
- * Enchantability: 5
- * Mining Level: 2
-
-Lapis:
- * Speed: 1.7
- * Durability: 220
- * Enchantability: 30
- * Mining Level: 1
-
-Quartz:
- * Speed: 2.3
- * Durability: 1028
- * Enchantability: 10
- * Mining Level: 2
-
-Fiery:
- * Speed: 2
- * Durability: 750
- * Enchantability: 15
- * Mining Level: 3
-
-Prismarine:
- * Speed: 3.4
- * Durability: 750
- * Enchantability: 20
- * Mining Level: 3
-
-Ender:
- * Speed: 2.85
- * Durability: 1561
- * Enchantability: 10
- * Mining Level: 3
-
-Slime:
- * Speed: 1.7
- * Durability: 1500
- * Enchantability: 20
- * Mining Level: 2
+_Thanks to Wdavery for the wiki formatting!_
